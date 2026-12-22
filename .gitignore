@@ -55,3 +55,6 @@ testes-rede/saida/
 # Estado do update.sh
 .sentinela-pre-tags
 .operacao.lock/
+
+# Mapa do código (graphify), gerado em cada computador
+graphify-out/
